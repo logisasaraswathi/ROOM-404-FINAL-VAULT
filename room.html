@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Security Challenge</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+    <div>ROOM 404 <span>// FACILITY SYSTEM</span></div>
+    <div id="timer">15:00</div>
+</header>
+
+<main class="game-layout">
+    <section class="panel">
+        <div class="status-row">
+            <span id="level-label">SECURITY LEVEL 01</span>
+            <span id="progress-text">0 / 5 COMPLETE</span>
+        </div>
+        <div class="progress"><div id="progress-bar"></div></div>
+        <p class="eyebrow" id="room-code">SYSTEM ACCESS</p>
+        <h1 id="puzzle-title">LOADING...</h1>
+        <p id="puzzle-story" class="story"></p>
+        <div id="puzzle-content" class="puzzle-content"></div>
+        <div class="actions">
+            <button class="btn" id="submit-btn" onclick="submitAnswer()">SUBMIT ANSWER</button>
+        </div>
+        <button class="hint-btn" onclick="showHint()">REQUEST HINT</button>
+        <p id="hint-text" class="hint"></p>
+        <p class="warning">ONE WRONG ANSWER = IMMEDIATE GAME OVER</p>
+    </section>
+
+    <aside class="panel side-panel">
+        <h3>MISSION STATUS</h3>
+        <p id="status-message">SYSTEM ACTIVE</p>
+        <div id="level-list"></div>
+        <p class="muted small">Your progress is saved on this device.</p>
+    </aside>
+</main>
+<script src="js/game.js"></script>
+</body>
+</html>
